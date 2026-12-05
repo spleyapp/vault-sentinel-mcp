@@ -1,5 +1,7 @@
 # VaultSentinel MCP & CLI
 
+[![VaultSentinel MCP server](https://glama.ai/mcp/servers/spleyapp/vault-sentinel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/spleyapp/vault-sentinel-mcp)
+
 <!-- SPLEY-HERO-START -->
 [![VaultSentinel — Live Morpho & Kamino DeFi Exit-Liquidity Trap Radar](./docs/preview.png)](https://vaultsentinel.netlify.app)
 
@@ -164,3 +166,12 @@ Browse the unified storefront & paid-kit previews at **[spleyapp.github.io](http
 | **Game SFX & Console** | [SynthJuice + GodotConsoleKit](https://synthjuice.netlify.app) — Pure WebAudio DSP SFX (0 AI tag) + Godot 4 console kit | [spleyapp/godot-console-glyphs-free](https://github.com/spleyapp/godot-console-glyphs-free) |
 
 <!-- SPLEY-UPGRADE-END -->
+
+## Glama MCP Server Directory
+
+[![VaultSentinel MCP server](https://glama.ai/mcp/servers/spleyapp/vault-sentinel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/spleyapp/vault-sentinel-mcp)
+
+Explore this server on [Glama](https://glama.ai/mcp/servers/spleyapp/vault-sentinel-mcp) to:
+
+- browse the server's read-only tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
