@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.spleyapp/vault-sentinel-mcp",
+  "title": "VaultSentinel — Curated DeFi Vault Exit-Liquidity & Bad-Debt Risk Oracle",
+  "description": "100% read-only MCP server & CLI auditing real exit liquidity, utilization traps, collateral depeg stress, and EIP-1967 curator governance across Morpho (Ethereum/Base) and Kamino (Solana), with PayAI Base USDC x402 API support.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vaultsentinel.netlify.app",
+  "repository": {
+    "url": "https://github.com/spleyapp/vault-sentinel-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "github:spleyapp/vault-sentinel-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "VAULT_SENTINEL_API_URL",
+          "description": "Optional hosted VaultSentinel API URL (defaults to direct live Morpho/Kamino/PublicNode RPC queries).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

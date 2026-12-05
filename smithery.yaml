@@ -1,0 +1,19 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      vaultSentinelApiUrl:
+        type: string
+        title: VaultSentinel Hosted API URL (Optional)
+        description: Optional hosted VaultSentinel base URL. Leave empty to query live Morpho Blue GraphQL, Solana Kamino API, PublicNode RPCs, and Sourcify v2 directly.
+    required: []
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["bin/vault-sentinel-mcp.mjs"],
+      env: config.vaultSentinelApiUrl
+        ? { VAULT_SENTINEL_API_URL: config.vaultSentinelApiUrl }
+        : {}
+    })
+  exampleConfig: {}

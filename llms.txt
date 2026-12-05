@@ -1,0 +1,31 @@
+# VaultSentinel MCP & DeFi Vault Risk Oracle
+
+> Headline APY lies. Real exit liquidity doesn't. VaultSentinel is a 100% read-only MCP server, CLI, and PayAI x402 risk oracle that audits curated DeFi vaults across Morpho Blue (Ethereum & Base) and Kamino (Solana) for real withdrawable exit liquidity, utilization traps, collateral depeg bad-debt risk, and on-chain EIP-1967 proxy / curator EOA governance.
+
+## Quick Install (Zero Auth)
+- Claude Code: `claude mcp add vault-sentinel -- npx -y github:spleyapp/vault-sentinel-mcp`
+- CLI Radar: `npx -y github:spleyapp/vault-sentinel-mcp --radar`
+- CLI Single Vault Audit: `npx -y github:spleyapp/vault-sentinel-mcp --vault ethereum 0x55555815a5595991C3A0Ff119B59AEF6C8B55555`
+- CLI Read-Only Wallet Scan: `npx -y github:spleyapp/vault-sentinel-mcp --wallet 0x93904eeC579e5bF7a57C2DD4AfbEA0F1C3e6A1D1`
+
+## MCP Tools
+- `get_vault_trap_radar`: Live Morpho + Kamino curated vault trap leaderboard with Safety Score (0-100, Grade A-F), real exit liquidity %, max utilization %, curator fee %, and exotic collateral exposure.
+- `audit_vault_exit_liquidity`: Deep per-market withdrawal liquidity breakdown, 5%/10%/20% collateral depeg bad-debt simulation, live EIP-1967 proxy slot check, curator/owner EOA vs multisig classification, and Sourcify v2 source verification.
+- `scan_wallet_vault_exposure`: 100% read-only multi-chain Morpho wallet risk exposure audit (never asks for wallet connect or signatures).
+- `get_x402_payment_info`: Machine-readable PayAI Base Mainnet USDC x402 payment spec and Pro/Stress Dossier pricing.
+
+## Machine-Payable x402 Endpoints (Base Mainnet USDC via PayAI)
+- Web Terminal: https://vaultsentinel.netlify.app
+- Facilitator: https://facilitator.payai.network (zero-KYC mainnet)
+- Network: eip155:8453 (Base Mainnet)
+- Asset: USDC (0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913)
+- Recipient (payTo): 0xa32816145ddB4c141E635022fE50917f3ec4b978
+- Solana Recipient (SOL/USDC Pro): 7dhXhA8b3CPP8oZDK8kF74jPWmHnwK8ykDUNyFZecce4
+- `GET https://vaultsentinel.netlify.app/api/x402/vault-score?chain=ethereum&address=0x...` — $0.02 USDC
+- `GET https://vaultsentinel.netlify.app/api/x402/wallet-xray?address=0x...` — $0.05 USDC
+
+## Repositories & Discovery
+- GitHub: https://github.com/spleyapp/vault-sentinel-mcp
+- Official MCP Registry Manifest: https://raw.githubusercontent.com/spleyapp/vault-sentinel-mcp/main/server.json
+- A2A Agent Card: https://vaultsentinel.netlify.app/.well-known/agent-card.json
+- x402 Discovery Manifest: https://vaultsentinel.netlify.app/.well-known/x402

@@ -1,0 +1,46 @@
+{
+  "name": "VaultSentinel",
+  "description": "100% read-only DeFi curated vault exit-liquidity, bad-debt stress simulation, and curator proxy governance oracle for Morpho (Ethereum/Base) and Kamino (Solana).",
+  "url": "https://vaultsentinel.netlify.app",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "VaultSentinel (spleyapp)",
+    "url": "https://github.com/spleyapp/vault-sentinel-mcp"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["application/json", "text/plain"],
+  "defaultOutputModes": ["application/json", "text/plain"],
+  "skills": [
+    {
+      "id": "get_vault_trap_radar",
+      "name": "Live Curated Vault Trap Radar",
+      "description": "Scans live Morpho Blue (Ethereum/Base) and Kamino (Solana) vaults to flag exit-liquidity traps, >90% utilization markets, predatory curator fees, and exotic collateral."
+    },
+    {
+      "id": "audit_vault_exit_liquidity",
+      "name": "Deep Vault Exit-Liquidity & Proxy Governance Audit",
+      "description": "Runs 5%/10%/20% collateral depeg bad-debt simulations plus live EIP-1967 proxy slot and EOA curator checks via PublicNode RPC and Sourcify v2."
+    },
+    {
+      "id": "scan_wallet_vault_exposure",
+      "name": "Read-Only Wallet Vault Exposure Scan",
+      "description": "Audits any 0x EVM wallet across Ethereum & Base Morpho vaults with zero wallet connection or signatures."
+    }
+  ],
+  "payments": {
+    "protocol": "x402",
+    "facilitator": "https://facilitator.payai.network",
+    "network": "eip155:8453",
+    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "payTo": "0xa32816145ddB4c141E635022fE50917f3ec4b978",
+    "solanaPayTo": "7dhXhA8b3CPP8oZDK8kF74jPWmHnwK8ykDUNyFZecce4",
+    "endpoints": {
+      "vaultScore": "https://vaultsentinel.netlify.app/api/x402/vault-score",
+      "walletXray": "https://vaultsentinel.netlify.app/api/x402/wallet-xray"
+    }
+  }
+}

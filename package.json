@@ -1,0 +1,54 @@
+{
+  "name": "vault-sentinel-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server & CLI for auditing curated DeFi vault real exit liquidity, utilization traps, bad-debt stress, and curator proxy governance across Morpho (Ethereum/Base) and Kamino (Solana), with PayAI Base USDC x402 support.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "vault-sentinel-mcp": "./bin/vault-sentinel-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "server.json",
+    "smithery.yaml",
+    "llms.txt",
+    ".well-known/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/vault-sentinel-mcp.mjs",
+    "radar": "node ./bin/vault-sentinel-mcp.mjs --radar",
+    "test": "node ./test/smoke.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "defi",
+    "morpho",
+    "kamino",
+    "x402",
+    "risk",
+    "ai-agent",
+    "base",
+    "solana",
+    "ethereum",
+    "exit-liquidity",
+    "vault-security"
+  ],
+  "author": "VaultSentinel (spleyapp)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spleyapp/vault-sentinel-mcp.git"
+  },
+  "homepage": "https://github.com/spleyapp/vault-sentinel-mcp#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
