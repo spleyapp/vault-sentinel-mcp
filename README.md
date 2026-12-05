@@ -1,5 +1,11 @@
 # VaultSentinel MCP & CLI
 
+<!-- SPLEY-HERO-START -->
+[![VaultSentinel — Live Morpho & Kamino DeFi Exit-Liquidity Trap Radar](./docs/preview.png)](https://vaultsentinel.netlify.app)
+
+> **Live Web Terminal:** [vaultsentinel.netlify.app](https://vaultsentinel.netlify.app) · **100% Read-Only (Zero Wallet Connect)** · **x402 API:** `$0.02` Base Mainnet USDC · **Sibling DeFi/Trading Tools:** [OracleGuard](https://oracleguard.netlify.app) & [PolyTax8949](https://polytax8949.netlify.app)
+<!-- SPLEY-HERO-END -->
+
 **Headline APY Lies. Real Exit Liquidity Doesn't.**
 
 `vault-sentinel-mcp` is a **100% read-only**, zero-config Model Context Protocol (MCP) server and standalone CLI that audits curated DeFi vaults across **Morpho Blue (Ethereum & Base)** and **Kamino (Solana)** for real withdrawable exit liquidity, utilization traps, collateral depeg bad-debt risk, and on-chain EIP-1967 proxy / curator EOA governance.
@@ -118,3 +124,43 @@ npm test
 ## License
 
 MIT © 2026 VaultSentinel (`spleyapp`)
+
+<!-- SPLEY-UPGRADE-START -->
+---
+
+## Live Dec 5, 2026 Verified Trap Snapshot (134 Vaults · $3.84B TVL)
+
+| Vault | Paper TVL | Real Instant Exit Liq | Key Risk Caught Live | Grade |
+| :--- | :---: | :---: | :--- | :---: |
+| **Adpend USDC (Morpho)** | `$1.675B` | `0.00%` (`$0`) | 99.9999% utilization / 100% `sdeUSD` bad-debt zombie | **F** |
+| **1337 USDC (Morpho)** | `$893.4M` | `0.00%` | 100% zombie exposure, zero withdrawable liquidity | **F** |
+| **Steakhouse ETH (Morpho)** | Multi-$M | `0.42%` | Severe withdrawal exit bottleneck | **D/F** |
+| **Smokehouse USDC (Morpho)** | `$9.94M` | `<5%` | `95.3%–97.68%` peak utilization on `PT-reUSD-10DEC2026` | **D** |
+
+### Instant Pro Unlocks & Machine APIs
+- **$29 One-Time Wallet Stress Dossier** — Full multi-vault bad-debt depeg simulation & downloadable JSON/Markdown report ([Scan Free First](https://vaultsentinel.netlify.app)).
+- **$49/mo LP Guardian ($125/qtr)** / **$199/mo Fund & Treasury Shield ($499/qtr)** — Continuous utilization & EIP-1967 proxy upgrade webhook alerts.
+- **$499 Custom Treasury / DAO Risk Audit** — Book directly via the live form at [vaultsentinel.netlify.app](https://vaultsentinel.netlify.app) or [or@spley.app](mailto:or@spley.app).
+- **PayAI `x402` Machine API:** `GET https://vaultsentinel.netlify.app/api/x402/vault-score` (`$0.02` Base USDC) & `/api/x402/wallet-xray` (`$0.05` Base USDC).
+
+**Trading on Polymarket too?** Check resolution clauses on **[OracleGuard](https://oracleguard.netlify.app)** and reconcile 2026 expired losing shares before Dec 31 on **[PolyTax8949](https://polytax8949.netlify.app)**.
+
+---
+
+## More Live Spley Ventures Tools (Dec 2026)
+
+Browse the unified storefront & paid-kit previews at **[spleyapp.github.io](https://spleyapp.github.io)** — all scanners are **100% read-only / client-side**, with instant non-custodial USDC/SOL unlocks, PayAI `x402` Base Mainnet APIs, and card/invoice or 24h DFY sprint requests via [or@spley.app](mailto:or@spley.app).
+
+| Category | Live Tool | Free OSS CLI / MCP |
+| :--- | :--- | :--- |
+| **DeFi Vault Risk** | [VaultSentinel](https://vaultsentinel.netlify.app) — Morpho & Kamino real exit-liquidity radar | `npx -y github:spleyapp/vault-sentinel-mcp` |
+| **Prediction Markets** | [OracleGuard](https://oracleguard.netlify.app) — Polymarket/Limitless UMA dispute & fake-arb auditor | `npx -y github:spleyapp/oracle-guard-mcp` |
+| **Polymarket Tax** | [PolyTax8949](https://polytax8949.netlify.app) — Dec 31 tax-loss harvest & IRS Form 8949 / Koinly CSV | [spleyapp/polytax-8949-mcp](https://github.com/spleyapp/polytax-8949-mcp) |
+| **MoR Migration** | [MoRSwitch](https://morswitch.netlify.app) — Lemon Squeezy Mar 31, 2027 shutdown switchboard & Kit | `npx -y github:spleyapp/ls-migrate-check` |
+| **Shopify Compliance** | [ShopCliff](https://shopcliff.netlify.app) — Dec 8 `allowed_sources` & Jan 1 delisting auditor + 401 simulator | `npx -y github:spleyapp/shopcliff-check` |
+| **CA SaaS & AI Tax** | [SB122Ready](https://sb122ready.netlify.app) — Jan 1, 2027 California SB 122 nexus & IaaS split calculator | [spleyapp/sb122-check](https://github.com/spleyapp/sb122-check) |
+| **AI & n8n Hardening** | [StackBay Fortress](https://stackbay.netlify.app) — Post-Black-October hardened n8n & OpenClaw stacks | [n8n-hardened-railway](https://github.com/spleyapp/n8n-hardened-railway) · [agent-costguard-railway](https://github.com/spleyapp/agent-costguard-railway) |
+| **3D / WebGL Shaders** | [ShaderDrop](https://shaderdrop-studio.netlify.app) — 60fps interactive Three.js/R3F/Godot/Unity shader studio | [spleyapp/shaderdrop-free](https://github.com/spleyapp/shaderdrop-free) |
+| **Game SFX & Console** | [SynthJuice + GodotConsoleKit](https://synthjuice.netlify.app) — Pure WebAudio DSP SFX (0 AI tag) + Godot 4 console kit | [spleyapp/godot-console-glyphs-free](https://github.com/spleyapp/godot-console-glyphs-free) |
+
+<!-- SPLEY-UPGRADE-END -->
