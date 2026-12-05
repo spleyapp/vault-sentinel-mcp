@@ -46,9 +46,5 @@
   "homepage": "https://github.com/spleyapp/vault-sentinel-mcp#readme",
   "engines": {
     "node": ">=20.0.0"
-  },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
-    "zod": "^4.6.7"
   }
 }
